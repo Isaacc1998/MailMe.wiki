@@ -21,7 +21,7 @@
    * Redux State management
 
 ## Frontend Lead
- Kyungmin Lee 
+  Kyungmin Lee 
      * [Linkedin](link placeholder)
      * [GitHub](https://github.com/KmLee7)
 
