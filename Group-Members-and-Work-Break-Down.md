@@ -1,6 +1,6 @@
 # Team Members 
 ## Project Manager
- * Shawn Mallon 
+ Shawn Mallon 
    * [Linkedin](https://www.linkedin.com/in/shawn-mallon-3050b7161)
    * [GitHub](https://github.com/lokisk1155)
 
@@ -10,7 +10,7 @@
    * Gmail API interaction
 
 ## Technical Lead
- * William Chan 
+ William Chan 
    * [Linkedin](https://www.linkedin.com/in/william-chan-3bb674194/)
    * [GitHub](https://github.com/wc2184)
 
@@ -21,7 +21,7 @@
    * Redux State management
 
 ## Frontend Lead
- *  Kyungmin Lee 
+ Kyungmin Lee 
      * [Linkedin](link placeholder)
      * [GitHub](https://github.com/KmLee7)
 
@@ -29,7 +29,7 @@
    * React Component implementation + CSS 
    
 ## Backend Lead 
- * Isaac Choi 
+ Isaac Choi 
      * [Linkedin](https://www.linkedin.com/in/isaac-choi-38636723b/)
      * [GitHub](https://github.com/Isaacc1998)
 
