@@ -29,7 +29,7 @@
    * React Component implementation + CSS 
    
 ## Backend Lead 
- * Issac Choi 
+ * Isaac Choi 
      * [Linkedin](https://www.linkedin.com/in/isaac-choi-38636723b/)
      * [GitHub](https://github.com/Isaacc1998)
 
