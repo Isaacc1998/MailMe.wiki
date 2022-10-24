@@ -22,7 +22,7 @@
 
 ## Frontend Lead
   Kyungmin Lee 
-     * [Linkedin](link placeholder)
+     * [Linkedin](https://github.com/KmLee7)
      * [GitHub](https://github.com/KmLee7)
 
  * Technical Responsibilities 
