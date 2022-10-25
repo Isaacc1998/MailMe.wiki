@@ -9,13 +9,12 @@
    * Backend Data Collection 
    * Gmail API interaction
 
-## Technical Lead
+## Technical Lead 
  William Chan 
    * [Linkedin](https://www.linkedin.com/in/william-chan-3bb674194/)
    * [GitHub](https://github.com/wc2184)
 
  ### Technical Responsibilities 
-   * Figma UI/UX design 
    * Technical design of the project
    * User-Friendly Engineering 
    * Redux State management
@@ -26,6 +25,7 @@
    * [GitHub](https://github.com/KmLee7)
 
  ### Technical Responsibilities 
+   * UI/UX Design
    * React Component implementation + CSS 
    
 ## Backend Lead 
