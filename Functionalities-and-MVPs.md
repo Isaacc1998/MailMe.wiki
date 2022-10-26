@@ -9,8 +9,6 @@
  * Each User has the ability to create and send emails to their mailing lists
     * includes email scheduling 
     * emails can be sent to multiple mailing lists
- * Users will have access to their history of emails sent 
-   * with the ability to use past emails as templates 
 
 # Email Analytics and Data Collection
  * For each mailing list track:
@@ -19,10 +17,11 @@
    * total number of subscription's from landing page QR/Link 
    
 # User-Friendly Engineering
- * Sign up for Mailme with google
+ * Users will have access to their history of emails sent 
+   * with the ability to use past emails as templates 
  * Import contacts 
    * Excel 
    * Text doc
-   * Apple contacts
+
 
 
