@@ -1,4 +1,7 @@
 # Mailing List Link 
+
+[MailMe Live Link](https://mailmeaa.herokuapp.com/login)
+
  * Each mailing list will come with a customizable landing page.
  * Users can visit the landing page via QR code or direct Link
    * When a User submits their email on the landing page
