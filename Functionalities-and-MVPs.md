@@ -1,7 +1,5 @@
-# Mailing List Link 
-
-[MailMe Live Link](https://mailmeaa.herokuapp.com/login)
-
+# Mailing List's
+ * Mailing list's will hold emails 
  * Each mailing list will come with a customizable landing page.
  * Users can visit the landing page via QR code or direct Link
    * When a User submits their email on the landing page
@@ -20,11 +18,10 @@
    * total number of subscription's from landing page QR/Link 
    
 # User-Friendly Engineering
- * Users will have access to their history of emails sent 
+ * Email History  
    * with the ability to use past emails as templates 
- * Import contacts 
-   * Excel 
-   * Text doc
+ * Tutorial 
+
 
 
 
