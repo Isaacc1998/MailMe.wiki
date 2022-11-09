@@ -21,7 +21,7 @@
  * Email History  
    * with the ability to use past emails as templates 
  * Tutorial 
- * Search Bar, to find what emails belong in each mailing list
+ * Search Bar, to find what mailing lists contain an email
 
 
 
