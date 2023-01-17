@@ -1,5 +1,5 @@
 # Team Members 
-## Project Manager
+## Project Leader
  Shawn Mallon 
    * [Linkedin](https://www.linkedin.com/in/shawn-mallon-3050b7161)
    * [GitHub](https://github.com/lokisk1155)
